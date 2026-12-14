@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">Logotipo da Startup DevOps</title>
+  <rect width="160" height="160" rx="24" fill="#2563eb"/>
+  <path d="M48 52h64v16H48zm0 40h64v16H48z" fill="#fff"/>
+  <circle cx="48" cy="52" r="8" fill="#bfdbfe"/>
+  <circle cx="112" cy="108" r="8" fill="#bfdbfe"/>
+</svg>
